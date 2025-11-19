@@ -1,0 +1,10 @@
+http:
+  port: "8080"
+
+youtube:
+  apiKey: "AIzaSyCAJzTJgPJzXYKCum6DOiBzzmfsNXsPIyg"
+
+redis:
+  host: "localhost:6379"
+  password: ""
+  db: 0

@@ -24,7 +24,7 @@ func main() {
 	redisClient := cache.NewRedisClient(cfg)
 
 	// Initialize provider factory
-	providerFactory := providers.NewProviderFactory(redisClient, logger)
+	providerFactory := providers.NewProviderFactory(redisClient, logger, cfg.YouTube.ApiKey)
 
 	// Initialize content service layer
 	contentService := service.NewContentService(providerFactory)
